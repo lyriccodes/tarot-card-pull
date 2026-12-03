@@ -3,7 +3,12 @@
 body {
   margin:0;
   padding:3rem 1rem;
-  background: radial-gradient(ellipse at center, #693ba3 0%, #2c1647 50%, #000 100%);
+  background: radial-gradient(ellipse at center,
+  #eee4ff 0%,
+  #d8b4fe 35%,
+  #693ba3 60%,
+  #2c1647 80%,
+  #000 100%);
   min-height: 100vh;
   box-sizing: border-box;
   color: #241634;
