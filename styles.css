@@ -3,13 +3,15 @@
 body {
   margin:0;
   padding:3rem 1rem;
-  background: #eee4ff;
+  background: radial-gradient(ellipse at center, #693ba3 0%, #2c1647 50%, #000 100%);
+  min-height: 100vh;
+  box-sizing: border-box;
   color: #241634;
   font-family: Verdana, sans-serif;
 }
 
 main {
-  max-width: 28 rem;
+  max-width: 28rem;
   margin: 0 auto;
   padding: 0 1rem 1.5rem;
   border: 2px solid #342151;
@@ -32,7 +34,7 @@ h1 {
   place-items: center;
   width: 9rem;
   aspect-ratio:2/3;
-  margin: 0auto 1.25rem;
+  margin: 0 auto 1.25rem;
   border: 5px double #e5c8ff;
   border-radius: 0.65rem;
   background: radial-gradient(ellipse, #6641a2, #281742);
